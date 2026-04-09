@@ -1,0 +1,4 @@
+interface:
+  display_name: "Refactor"
+  short_description: "Refactor code for maintainability with unchanged behavior"
+  default_prompt: "Refactor the target code to improve structure and readability while preserving behavior."

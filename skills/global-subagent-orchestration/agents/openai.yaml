@@ -1,0 +1,4 @@
+interface:
+  display_name: "Global Orchestration"
+  short_description: "General subagent workflow routing for coding tasks"
+  default_prompt: "Classify this software task, choose the right subagent workflow, and execute it end-to-end with minimal back-and-forth."
